@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tudesquite.com/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://tudesquite.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://tudesquite.com/img/tudesquite-bolsa-150g.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/tudesquite-bolsa-3-porciones.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/paso-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/paso-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/paso-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/paso-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/paso-5.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/foto-sirviendo.webp</image:loc></image:image>
+    <image:image><image:loc>https://tudesquite.com/img/foto-listo.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://tudesquite.com/video/tudesquite-poster.webp</video:thumbnail_loc>
+      <video:title>Cómo preparar Tu D&apos;Esquite</video:title>
+      <video:description>Prepara esquites liofilizados Tu D&apos;Esquite en 10 minutos: abre, sirve, agrega agua caliente, tapa y prepáralo a tu gusto.</video:description>
+      <video:content_loc>https://tudesquite.com/video/tudesquite-preparacion.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
 </urlset>

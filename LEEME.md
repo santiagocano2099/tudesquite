@@ -7,7 +7,9 @@ Sitio estático: no requiere servidor, base de datos ni pagos. Se monta gratis e
 - `404.html` — página de error
 - `robots.txt`, `sitemap.xml` — SEO
 - `favicon.svg`, `apple-touch-icon.png`, `icon-512.png`, `site.webmanifest` — íconos
-- `og-image.png` — imagen al compartir en WhatsApp, Facebook, X
+- `og-image.jpg` — imagen al compartir en WhatsApp, Facebook, X (foto real del producto)
+- `img/` — fotos del producto en .webp (empaques, fotos reales, pasos)
+- `video/` — video en .mp4 (H.264, ~2 MB) y su portada
 - `_headers` — seguridad y caché (Netlify y Cloudflare Pages lo leen solos)
 
 ## Opción 1 (la más fácil): Netlify Drop — 2 minutos
@@ -39,3 +41,12 @@ Sitio estático: no requiere servidor, base de datos ni pagos. Se monta gratis e
 - **Redes**: confirma los usuarios de Instagram/Facebook/TikTok (`tudesquite`).
 - **Origen**: el pie dice "Hecho en Hidalgo"; ajústalo si es necesario.
 - **Fotos reales** del vaso preparado: súmalas en .webp con `alt` descriptivo.
+
+## Cambios del 3 dic 2026
+- Fotos reales de los empaques y del producto, optimizadas en .webp.
+- Video comprimido para web: se reproduce en silencio al llegar a él y solo se descarga en ese momento.
+- Se destaca: sin sellos de advertencia, vegano, sin conservadores y que la bolsa de 150 g alcanza para 3 personas (3 porciones de 50 g).
+- SEO: datos estructurados de producto (con información nutrimental), video y preguntas frecuentes; sitemap con imágenes y video.
+- Al subir a GitHub: sube también las carpetas `img` y `video` y el archivo `og-image.jpg`. `og-image.png` ya no se usa.
+- Por ahora solo se vende la bolsa de 150 g: se quitó el vaso de 55 g del sitio y de los datos para Google.
+- Junto al video: fotos de la bolsa sirviéndose y del esquite listo (sin el fondo de la oficina).
